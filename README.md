@@ -1,5 +1,6 @@
 # proyectoPOO
 proyecto de Programación orientada a objetos 
+
 Gustavo Gabriel Marquina Tamayo
 
 El propósito del proyecto es crear un juego al estilo de "Subway Surfers", que es un juego en el que un personaje avanza infinitamente entre 3 carriles esquivando obstáculos.
@@ -8,13 +9,18 @@ Este juego copia la esencia de ese juego pero cambiando la temática, en este ca
 
 ¿CÓMO JUGAR? 
 es necesario contar con python 3.13 o superior
+
 [uv](https://docs.astral.sh/uv/)
 
 descarga: 
   git clone https://github.com/gusatvsbdioasnd/proyectoPOO.git
+  
   cd TU_REPOSITORIO
+  
   uv sync
+  
   uv run main.py
+  
   `uv sync` crea el entorno virtual e instala numpy automáticamente.
 
 CONTROLES:
