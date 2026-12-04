@@ -1,0 +1,13 @@
+# entorno virtual: cada quien lo crea con "uv sync"
+.venv/
+
+# configuración personal de PyCharm
+.idea/
+
+# archivos que generan Python y macOS solos
+__pycache__/
+.DS_Store
+
+# archivos del proyecto que no quiero subir
+main_consola.py
+juegov1.py
