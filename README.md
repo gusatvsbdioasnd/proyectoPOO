@@ -11,7 +11,7 @@ es necesario contar con python 3.13 o superior
 [uv](https://docs.astral.sh/uv/)
 
 descarga: 
-  git clone https://github.com/TU_USUARIO/TU_REPOSITORIO.git
+  git clone https://github.com/gusatvsbdioasnd/proyectoPOO.git
   cd TU_REPOSITORIO
   uv sync
   uv run main.py
